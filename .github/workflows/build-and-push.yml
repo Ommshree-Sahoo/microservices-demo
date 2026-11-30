@@ -1,7 +1,9 @@
 name: Build and Push All Microservices
  
 on:
-  workflow_dispatch:
+  push:
+    branch:
+      - main
  
 env:
   AWS_REGION: ap-south-1
