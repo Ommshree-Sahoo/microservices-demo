@@ -2,7 +2,7 @@ name: Build and Push All Microservices
  
 on:
   push:
-    branch:
+    branches:
       - main
  
 env:
