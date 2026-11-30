@@ -96,9 +96,4 @@ jobs:
           docker build -t $ECR_REGISTRY/online-boutique-shoppingassistantservice:latest src/shoppingassistantservice
           docker push $ECR_REGISTRY/online-boutique-shoppingassistantservice:latest
  
-Dalei, Sangram - Ext added Mohanty, Bhargabi - Ext to the chat and shared chat history from the past day.
-
- 
-Monday 11:15 Mohanty, Bhargabi - Ext started a meeting.
-
  
